@@ -6,7 +6,7 @@
 
 ## 開き方
 
-スマートフォンやPCで公開版のURLを開けます。入力には架空の情報を使ってください。[GitHub Pagesで「となり」を開く](https://yuumaokamori015710-droid.github.io/tonari-support-demo/)
+スマートフォンやPCで公開版のURLを開けます。入力には架空の情報を使ってください。[GitHub Pagesで「となり」を開く](https://sapiense2026.github.io/tonari-support-demo/)
 
 ### ローカルサーバー（推奨）
 
